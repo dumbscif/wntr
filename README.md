@@ -1,5 +1,7 @@
 # WNTR:\\\\Project StarFire UFO Sighting Tracker — free public web app
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=ufo-sightings)
+
 A free website anyone can open (no sign-in, no payment) that shows a worldwide, sourced archive of UFO/UAP sighting reports.
 It updates itself automatically: hourly on GitHub (free for public repos), twice a day on GitLab. **It uses no AI and no Grok usage.** A small Python program
 reads public news and report feeds, keeps sighting reports, finds the place on a map, and publishes the site.

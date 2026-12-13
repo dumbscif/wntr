@@ -85,6 +85,17 @@
 "nom:portugal": null,
 "nom:real life": null,
 "nom:romania": null,
+"nom:sagamore beach": {
+"cc": "US",
+"continent": "NA",
+"country": "United States",
+"gid": null,
+"lat": 41.7984,
+"lon": -70.5289,
+"place": "Sagamore Beach, Bourne, Barnstable County, Massachusetts, 02562, United States",
+"precision": "approximate; OpenStreetMap Nominatim lookup of 'Sagamore Beach'; not an object position",
+"tz": null
+},
 "nom:sahiwal’s": null,
 "nom:scottish": {
 "cc": "GB",

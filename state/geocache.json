@@ -13,6 +13,17 @@
 "nom:cluj, romania. the poster claims": null,
 "nom:colombia, guatemala and more from de": null,
 "nom:colorado": null,
+"nom:county roscommon": {
+"cc": "IE",
+"continent": "EU",
+"country": "Ireland",
+"gid": null,
+"lat": 53.6983,
+"lon": -8.2183,
+"place": "County Roscommon, Connacht, Éire / Ireland",
+"precision": "approximate; OpenStreetMap Nominatim lookup of 'County Roscommon'; not an object position",
+"tz": null
+},
 "nom:east germany": null,
 "nom:england": null,
 "nom:germany": null,

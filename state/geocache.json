@@ -125,6 +125,17 @@
 "precision": "approximate; OpenStreetMap Nominatim lookup of 'Scottish'; not an object position",
 "tz": null
 },
+"nom:seoul": {
+"cc": "KR",
+"continent": "AS",
+"country": "South Korea",
+"gid": null,
+"lat": 37.5667,
+"lon": 126.9783,
+"place": "서울특별시, 대한민국",
+"precision": "approximate; OpenStreetMap Nominatim lookup of 'Seoul'; not an object position",
+"tz": null
+},
 "nom:solar system": null,
 "nom:south america": null,
 "nom:thai": null,
